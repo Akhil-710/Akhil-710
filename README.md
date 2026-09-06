@@ -1,34 +1,57 @@
 # 👋 Hello, I'm Akhil
 
-🎓 BTech in Computer Science (Business Systems) – VIT-AP  
-📊 Aspiring Data Analyst  
+🎓 B.Tech Computer Science (Business Systems) – VIT-AP University  
+📊 Aspiring Data Analyst | Data Scientist | Machine Learning Enthusiast
 
-I am a fourth-year student focused in data analytics& data science . I enjoy working with structured data to clean, analyze, and generate meaningful business insights.
+I am a final-year Computer Science student focused on **Data Analytics, Data Science, Machine Learning, and Business Intelligence**.
 
-Currently, I work with SQL, Excel, and Power BI to perform data analysis and build interactive dashboards.
+I enjoy working with data to clean and transform raw information, uncover meaningful patterns, build predictive models, and create insights that support data-driven decision-making.
 
----
-
-## 🛠 Skills
-
-- **Excel**
-  - Data Cleaning
-  - Pivot Tables
-  - Pivot Charts
-  - Slicers
-  - Dashboard Creation
-
-- **SQL**
-  - SELECT queries
-  - WHERE, GROUP BY
-  - Joins
-  - Aggregations
-
-- **Power BI**
-  - Data Modeling
-  - Interactive Dashboards
-  - Data Visualization
-
----
+Currently, I am building hands-on projects using **Python, SQL, Excel, Power BI, and Machine Learning**.
 
 
+## 🛠️ Skills
+
+### 🐍 Python & Data Science
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- Statistical Analysis
+
+### 🤖 Machine Learning
+- Scikit-learn
+- Regression
+- Classification
+- Feature Selection
+- Model Evaluation
+- Predictive Modeling
+
+### 🗄️ SQL
+- SELECT & Filtering
+- GROUP BY & Aggregations
+- Joins
+- Subqueries
+- Data Extraction & Analysis
+
+### 📊 Excel
+- Data Cleaning
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- Data Analysis
+- Dashboard Creation
+
+### 📈 Power BI
+- Data Modeling
+- DAX 
+- Interactive Dashboards
+- Data Visualization
+- Business Insights
+
+
+⭐ I enjoy building practical projects that turn **data into insights and insights into decisions.**
